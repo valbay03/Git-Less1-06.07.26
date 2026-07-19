@@ -1,3 +1,4 @@
+/* Головна */
 body {
     margin: 0;
     padding: 0;
@@ -118,4 +119,38 @@ small {
     height: 2px;
     border: none;
     background-color: #698EA2;
+}
+
+/* Контакти */
+.contact-info {
+    font-style: normal;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.contact {
+    background-color: #FDE5D6;
+    border-left: 6px solid #E4A576;
+    border-radius: 8px;
+    padding: 18px 24px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+
+.contact-link {
+    color: #152935;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 12px;
+}
+
+.contact-link:hover {
+    color: #086191;
+    text-decoration: underline;
 }
