@@ -154,3 +154,42 @@ small {
     color: #086191;
     text-decoration: underline;
 }
+
+/* Галерея */
+.gallery-menu {
+    text-align: center;
+}
+
+.gallery-link {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 8px 18px;
+    background-color: #E4A576;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.gallery-link:hover {
+    background-color: #698EA2;
+    color: #152935;
+}
+
+.gallery-images {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.gallery-images img {
+    display: inline-block;
+    margin: 10px;
+    background-color: #ccd5d2;
+    border: 6px solid #e4a576;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+.gallery-images img:hover {
+    border-color: #698ea2;
+}
