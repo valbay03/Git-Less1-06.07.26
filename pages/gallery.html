@@ -3,40 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>Галерея</title>
+    <title>Галерея</title>
+    <link href="../style.css" rel="stylesheet" type="text/css">
 </head>
-<body>  
-    <br> 
-    <header>
-         <nav>
-            <a href="../index.html">Головна</a>
-            <a href="../pages/gallery.html">Галерея</a>
-            <a href="../pages/contact.html">Контакти</a>
+<body>     
+    <header id="header">
+         <nav id="navigation">
+            <a class="nav-link" href="../index.html">Головна</a>
+            <a class="nav-link" href="../pages/gallery.html">Галерея</a>
+            <a class="nav-link" href="../pages/contact.html">Контакти</a>
          </nav>           
      </header>
+    <br>    
+    <h1 class="title">Моя галерея</h1>   
+    <div class="gallery-menu">
+        <a class="gallery-link" href="#sport">Спорт</a>
+        <a class="gallery-link" href="#books">Книги</a>
+        <a class="gallery-link" href="#cat">Лорі</a>
+    </div> 
     <br>  
-    <hr>  
-    <h1>Моя галерея</h1>   
-    <a href="#sport">Спорт</a> 
-    <a href="#books">Книги</a> 
-    <a href="#cat">Лорі</a>    
-    <br>  
-    <hr>
-    <h2 id="sport"> Спорт</h2>   
-    <img src="../photos/sport1.jpg" width="400" height="300" alt="теніс"> 
-    <img src="../photos/sport2.jpg" width="240" height="300" alt="каяк"> 
-    <br>
-    <hr>
-    <h2 id="books">Книги</h2>  
-    <img src="../photos/book1.jpg" width="400" height="300" alt="книжкова поличка"> 
-    <img src="../photos/book2.jpg" width="240" height="300" alt="книга">  
-    <br>
-    <hr>
-    <h2 id="cat">Лорі</h2>   
-    <img src="../photos/cat1.jpg" width="400" height="300" alt="кішка1"> 
-    <img src="../photos/cat2.jpg" width="400" height="300" alt="кішка2">  
-    <br>
-    <hr>
+    <hr class="line">
+    <h2 class="title-section" id="sport"> Спорт</h2>   
+    <div class="gallery-images"> 
+        <img src="../photos/sport1.jpg" width="400" height="300" alt="теніс"> 
+        <img src="../photos/sport2.jpg" width="240" height="300" alt="каяк"> 
+    </div>   
+    <hr class="line">
+    <h2 class="title-section" id="books">Книги</h2>  
+    <div class="gallery-images"> 
+        <img src="../photos/book1.jpg" width="400" height="300" alt="книжкова поличка"> 
+        <img src="../photos/book2.jpg" width="240" height="300" alt="книга">  
+    </div> 
+    <hr class="line">
+    <h2 class="title-section" id="cat">Лорі</h2>   
+    <div class="gallery-images"> 
+        <img src="../photos/cat1.jpg" width="400" height="300" alt="кішка1"> 
+        <img src="../photos/cat2.jpg" width="400" height="300" alt="кішка2">  
+    </div>    
+    <hr class="line">
 
 </body>
 </html>
